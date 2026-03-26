@@ -14,8 +14,8 @@ export default function App() {
           Click Me ✨
         </button>
         <div className="mt-8 flex justify-center gap-4">
-        <button className="bg-pink-500 hover:bg-pink-600 text-black px-4 py-2 rounded-lg">Love</button>
-        <button className="bg-green-500 hover:bg-green-600 text-black px-4 py-2 rounded-lg">Explore</button>
+        <button className="bg-yellow-500 hover:bg-pink-600 text-black px-4 py-2 rounded-lg">Love</button>
+        <button className="bg-pink-500 hover:bg-green-600 text-black px-4 py-2 rounded-lg">Explore</button>
         </div>
       </div>
     </div>

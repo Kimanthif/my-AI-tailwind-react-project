@@ -25,8 +25,8 @@ It includes a minimal aesthetic UI component to quickly see Tailwind in action a
 1. Clone the repo:
 
 ```bash
-git clone <your-repo-url>
-cd my-AI-tailwind-react-project
+- git clone https://github.com/Kimanthif/my-AI-tailwind-react-project
+- cd my-AI-tailwind-react-project
 
 ```
 
@@ -88,8 +88,8 @@ export default function App() {
           Click Me ✨
         </button>
         <div className="mt-8 flex justify-center gap-4">
-        <button className="bg-pink-500 hover:bg-pink-600 text-black px-4 py-2 rounded-lg">Love</button>
-        <button className="bg-green-500 hover:bg-green-600 text-black px-4 py-2 rounded-lg">Explore</button>
+        <button className="bg-yellow-500 hover:bg-pink-600 text-black px-4 py-2 rounded-lg">Love</button>
+        <button className="bg-pink-500 hover:bg-green-600 text-black px-4 py-2 rounded-lg">Explore</button>
         </div>
       </div>
     </div>
@@ -102,7 +102,7 @@ export default function App() {
 
 #### Screenshot Placeholder:
 
-![ui-screenshot](./ui-screenshot.png)
+![ui-screenshot](./UI%20screenshot.png)
 
 ### AI Prompt Journal
 
